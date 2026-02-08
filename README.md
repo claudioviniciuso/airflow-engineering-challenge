@@ -1,5 +1,7 @@
 # Desafio de Engenharia de Dados com Airflow e DBT
 
+> **⚠️ Fork com modificações**: Este repositório é um **fork** do desafio original, com implementações e adaptações desenvolvidas por [Juscelino Neto](https://www.linkedin.com/in/juscelinobarbosa/). A arquitetura, DAGs, modelos DBT e documentação foram customizados e expandidos conforme a solução do desafio técnico.
+
 Este projeto demonstra uma solução robusta de ETL para dados de e-commerce, integrando Apache Airflow para orquestração e DBT para transformações. A solução implementa autenticação JWT, tratamento avançado de erros e processamento em três camadas (Raw, Stage e Trusted).
 
 > **Destaques:**
